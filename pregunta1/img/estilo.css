@@ -1,0 +1,83 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: block;
+}
+header 
+{
+    background-color: #00439c;
+    display: flex;
+    text-align: center;
+}
+#logo 
+{
+    margin-left: 9px;
+    margin-top: 9px;
+    margin-bottom: 9px;
+    margin-right: 9px;
+    background-color: white;
+    width: 50px;
+    text-align: center;
+}
+.categoria
+{
+    
+    margin-top: auto;
+    margin: auto;
+    color: white;
+    font-size: 15px;
+    text-align: left;
+}
+#iniciar
+{
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    width: 80px;
+    margin: auto;
+    background-color: #4486db;
+    color: white;
+    display:flex
+    
+}
+#juego,#nombre,#nombre2,#miniresumen,#resumen
+{
+    color:white;
+    
+    
+}
+#información
+{
+
+    border-radius: 5px;
+    width: 80px;
+    margin-left: 20px;
+    text-align: center;
+    background-color: white;
+    color: blue;
+    display: flex;
+}
+#banner
+{
+    background-image: url(banner_principal.jpeg);
+    display: flex;
+    height: 800PX;
+
+}
+.imagenes
+{
+
+    margin-left: 200px;
+    text-align: center;
+    border-radius: 5px;
+    flex-direction: row;
+    width: 150px;
+    
+}
+#texto
+{
+    margin-top:300px;
+    margin-left: 80px;
+}
